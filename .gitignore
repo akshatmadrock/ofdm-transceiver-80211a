@@ -1,0 +1,7 @@
+# MATLAB workspace files (can be large and auto-generated)
+*.mat
+
+# OS files
+.DS_Store
+._*
+Thumbs.db
